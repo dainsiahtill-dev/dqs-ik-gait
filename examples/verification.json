@@ -1,0 +1,43 @@
+{
+  "package": "@monster-world/dqs-ik-gait",
+  "chrome": "157.0.8103.80",
+  "viewport": [
+    835,
+    574
+  ],
+  "mobileViewport": [
+    364,
+    388
+  ],
+  "result": {
+    "gpuSilhouetteWidths": {
+      "0": [
+        120,
+        120
+      ],
+      "90": [
+        84,
+        120
+      ],
+      "180": [
+        0,
+        120
+      ]
+    },
+    "screw": {
+      "mode": "screw",
+      "fraction": 0.75,
+      "angle": 121.5,
+      "height": 0.375
+    },
+    "gait": {
+      "mode": "gait",
+      "legs": 6,
+      "ikError": 5.551115123125783e-17,
+      "tailError": 0.0754448453765323,
+      "frames": 15
+    }
+  },
+  "errors": [],
+  "externalRequests": []
+}

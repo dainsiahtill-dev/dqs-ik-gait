@@ -1,0 +1,80 @@
+{
+  "name": "@monster-world/dqs-ik-gait",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Clean-Room Dual-Quaternion Skinning (DQS/ScLERP), Analytical 2-Bone & Conical FABRIK IK, Second-Order Spring Dynamics, and Twist-Free Bishop RMF Splines for Three.js.",
+  "keywords": [
+    "threejs",
+    "dual-quaternion",
+    "skinning",
+    "dqs",
+    "inverse-kinematics",
+    "fabrik",
+    "second-order-dynamics",
+    "bishop-frame",
+    "catmull-rom",
+    "procedural-animation"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./dqs": {
+      "types": "./dist/DualQuaternion.d.ts",
+      "import": "./dist/DualQuaternion.js"
+    },
+    "./ik": {
+      "types": "./dist/IKSolvers.d.ts",
+      "import": "./dist/IKSolvers.js"
+    },
+    "./dynamics": {
+      "types": "./dist/SecondOrderDynamics.d.ts",
+      "import": "./dist/SecondOrderDynamics.js"
+    },
+    "./splines": {
+      "types": "./dist/Splines.d.ts",
+      "import": "./dist/Splines.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "examples",
+    "tests",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE",
+    "benchmark.mjs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "benchmark": "node benchmark.mjs",
+    "test": "npm run build && node --test tests/unit.mjs",
+    "lab": "node examples/serve.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "lab:standalone": "npm run build && node examples/standalone.mjs",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "three": ">=0.160.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dainsiahtill-dev/dqs-ik-gait.git"
+  },
+  "config": {
+    "labPort": 4311
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "three": "0.187.0",
+    "typescript": "7.0.2",
+    "playwright-core": "1.65.2",
+    "vite": "8.3.8"
+  }
+}
